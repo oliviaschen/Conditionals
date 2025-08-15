@@ -1,0 +1,62 @@
+import UIKit
+
+// CONDITIONALS LESSON
+
+var first = "Olivia"
+var age = 14
+
+print(first == "Karlie")
+print(age == 15)
+print(age != 15)
+print(age >= 7)
+print(age <= 15)
+
+var score = 99
+if score >= 70 {
+    print("Congratulations! You passed!")
+} else {
+    print("Keep trying!")
+}
+
+var myNumber = 7
+if myNumber >= 0 {
+    print("Your number is positive!")
+} else {
+    print("Your number is negative!")
+}
+
+var secretNumber = 4
+var guess = 8
+if guess == secretNumber {
+    print("Congratulations! You guessed it!")
+} else if guess >= 4 {
+    print("Too high!")
+} else if guess <= 4 {
+    print("Too low!")
+}
+
+let myString = "Hello"
+let characterCount = myString.count
+if myString.count % 2 == 0 {
+    print("even")
+}
+
+if myString.count % 2 == 0 {
+    print("odd")
+}
+
+var favoriteFood = "Japanese"
+if favoriteFood == "Japanese" {
+    print("Correct!")
+} else if favoriteFood == "Sushi" {
+    print("Correct!")
+} else {
+    print("Try Again!")
+}
+
+
+
+
+
+
+    
